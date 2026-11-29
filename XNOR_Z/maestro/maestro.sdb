@@ -15,7 +15,7 @@
 						<value>XNOR</value>
 					</option>
 					<option>lib
-						<value>ECE555</value>
+						<value>555_project</value>
 					</option>
 					<option>sim
 						<value>hspiceD</value>
@@ -30,6 +30,7 @@
 						<value>active</value>
 					</option>
 				</tooloptions>
+				<origoptions></origoptions>
 			</test>
 		</tests>
 		<extensions>

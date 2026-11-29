@@ -3,8 +3,8 @@
 	<Test Name="ECE555_Multiplier_1">
 		<component Name="adeInfo" Type="skillTable">adeinfo
 			<field Name="descriptiontext" Type="string">"None"</field>
-			<field Name="designInfo" Type="list">("ECE555" "Multiplier" "schematic" "hspiceD")</field>
-			<field Name="projectDir" Type="string">"/userspace/jlee2222/simulation/ECE555/Multiplier/maestro/results/maestro/.tmpADEDir_jlee2222/ECE555_Multiplier_1/simulation"</field>
+			<field Name="designInfo" Type="list">("555_project" "Multiplier" "schematic" "hspiceD")</field>
+			<field Name="projectDir" Type="string">"/userspace/jlee2222/simulation/555_project/Multiplier/maestro/results/maestro/.tmpADEDir_jlee2222/ECE555_Multiplier_1/simulation"</field>
 		</component>
 		<component Name="nil" Type="skillTable">asiEnvSaveTable</component>
 		<component Name="convergence" Type="skillTable">sigList

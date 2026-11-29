@@ -2,9 +2,9 @@
 <statedb ICVersion="IC25.1-64b.ISR6.31" modifiedTime="10/11/2026 21:16:41" version="5">active
 	<Test Name="ECE555_INV_2bit_1">
 		<component Name="adeInfo" Type="skillTable">adeinfo
-			<field Name="projectDir" Type="string">"/userspace/jtamann/simulation/ECE555/INV_2bit/maestro/results/maestro/.tmpADEDir_jtamann/ECE555_INV_2bit_1/simulation"</field>
+			<field Name="projectDir" Type="string">"/userspace/jtamann/simulation/555_project/INV_2bit/maestro/results/maestro/.tmpADEDir_jtamann/ECE555_INV_2bit_1/simulation"</field>
 			<field Name="descriptiontext" Type="string">"None"</field>
-			<field Name="designInfo" Type="list">("ECE555" "INV_2bit" "schematic" "hspiceD")</field>
+			<field Name="designInfo" Type="list">("555_project" "INV_2bit" "schematic" "hspiceD")</field>
 		</component>
 		<component Name="nil" Type="skillTable">asiEnvSaveTable</component>
 		<component Name="convergence" Type="skillTable">sigList
