@@ -3,8 +3,8 @@
 	<Test Name="ECE555_XNOR_1">
 		<component Name="adeInfo" Type="skillTable">adeinfo
 			<field Name="descriptiontext" Type="string">"None"</field>
-			<field Name="projectDir" Type="string">"/userspace/jtamann/simulation/ECE555/XNOR/maestro/results/maestro/.tmpADEDir_jtamann/ECE555_XNOR_1/simulation"</field>
-			<field Name="designInfo" Type="list">("ECE555" "XNOR" "schematic" "hspiceD")</field>
+			<field Name="projectDir" Type="string">"/userspace/jtamann/simulation/555_project/XNOR/maestro/results/maestro/.tmpADEDir_jtamann/ECE555_XNOR_1/simulation"</field>
+			<field Name="designInfo" Type="list">("555_project" "XNOR" "schematic" "hspiceD")</field>
 		</component>
 		<component Name="nil" Type="skillTable">asiEnvSaveTable</component>
 		<component Name="convergence" Type="skillTable">sigList
